@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto - IoT</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="titulo-principal">IoT</h1>
+    <ul class="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="definicion.html">Definición</a></li>
+      <li><a href="funcionamiento.html">Cómo Funciona</a></li>
+      <li><a href="beneficios.html">Beneficios</a></li>
+      <li><a href="desafios.html">Desafíos</a></li>
+      <li><a href="preguntas.html">Preguntas Frecuentes</a></li>
+      <li><a href="contacto.html" class="activo">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="contacto">
+  <div class="recuadro">
+    <h2>Hablar con un Experto</h2>
+    <p>Complete el formulario a continuación y un representante experto en IoT se comunicará con usted en breve. Descubra cómo la tecnología conectada puede transformar su negocio y su vida cotidiana.</p>
+
+    <form class="formulario-contacto" id="form-contacto">
+      <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+      </div>
+
+      <div class="form-group">
+        <label for="apellido">Apellido</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido" required>
+      </div>
+
+      <div class="form-group">
+        <label for="funcion">Función laboral / Puesto</label>
+        <select id="funcion" name="funcion" required>
+          <option value="">Seleccione su puesto</option>
+          <option value="Ejecutivo">Ejecutivo</option>
+          <option value="Director">Director</option>
+          <option value="Gerente">Gerente</option>
+          <option value="Ingeniero">Ingeniero</option>
+          <option value="Estudiante">Estudiante</option>
+          <option value="Trabajador">Trabajador</option>
+          <option value="Vicepresidente">Vicepresidente</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="empresa">Empresa</label>
+        <input type="text" id="empresa" name="empresa" placeholder="Nombre de su empresa" required>
+      </div>
+
+      <div class="form-group">
+        <label for="correo">Correo electrónico del trabajo</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@empresa.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="telefono">Número comercial</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="+507 1234-5678" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pais">País o región</label>
+        <input type="text" id="pais" name="pais" placeholder="País o región" required>
+      </div>
+
+      <div class="form-group">
+        <label for="estado">Estado / Provincia</label>
+        <input type="text" id="estado" name="estado" placeholder="Estado o provincia" required>
+      </div>
+
+      <div class="form-group">
+        <label for="comentario">Comentario</label>
+        <textarea id="comentario" name="comentario" rows="5" placeholder="Escriba su mensaje aquí..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+  </div>
+
+  <!-- Mensaje flotante -->
+  <div id="mensaje-exito" class="mensaje-flotante">
+    ✅ ¡Su información fue enviada con éxito! Un experto se comunicará con usted en breve.
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 IoT | Sitio educativo creado para fines académicos.</p>
+</footer>
+
+<script>
+  const form = document.getElementById('form-contacto');
+  const mensaje = document.getElementById('mensaje-exito');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault(); // evitar que se recargue la página
+    mensaje.classList.add('mostrar');
+    setTimeout(() => {
+      mensaje.classList.remove('mostrar');
+      form.reset(); // limpiar formulario
+    }, 5000); // desaparece después de 5 segundos
+  });
+</script>
+
+</body>
+</html>
