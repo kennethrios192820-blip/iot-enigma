@@ -1,0 +1,585 @@
+/* Fuentes y reset básico */
+body, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #E0F7FF; /* azul cielo */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1E90FF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.titulo-principal {
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+}
+
+.menu li {
+  margin-left: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.activo {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.hero-image {
+  max-width: 650px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Sección destacados */
+.destacados {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.titulo-seccion {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #1E90FF;
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 25px;
+}
+
+.tarjeta {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  padding: 20px;
+  flex: 0 0 230px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+  color: #1E90FF;
+  margin-bottom: 12px;
+}
+
+.tarjeta p {
+  font-size: 14px;
+  color: #555;
+}
+
+.tarjeta:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* Introducción y dato curioso lado a lado con mismo ancho */
+.info {
+  padding: 50px 20px;
+}
+
+.contenido-principal {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+article, aside {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  flex: 1; /* mismas columnas */
+  box-sizing: border-box;
+}
+
+/* Footer */
+footer {
+  background-color: #1E90FF;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer .social a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer .social a:hover {
+  text-decoration: underline;
+}
+
+/* Responsivo */
+@media screen and (max-width: 900px) {
+  .contenido-principal {
+    flex-direction: column;
+  }
+
+  article, aside {
+    flex: 1 1 100%;
+  }
+
+  .tarjetas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta {
+    flex: 1 1 80%;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu li {
+    margin: 10px 0;
+  }
+}
+/* Definición IoT elegante */
+.definicion {
+  padding: 60px 20px;
+  background-color: #e6f2ff; /* azul cielo */
+}
+
+.recuadro {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  max-width: 1000px;
+  margin: 0 auto 60px auto;
+}
+
+/* Contenido en dos columnas */
+.contenido-dos-columnas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+/* Columna izquierda con texto */
+.texto-izquierda {
+  flex: 1 1 60%;
+}
+
+/* Columna derecha con video */
+.video-derecha {
+  flex: 1 1 35%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Video más pequeño, centrado */
+.video-iot-pequeno {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Recuadro secundario para info adicional */
+.recuadro-secundario {
+  background-color: #f0f8ff;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.recuadro h2 {
+  font-size: 38px;
+  color: #1E90FF;
+  margin-bottom: 25px;
+}
+
+.recuadro h3 {
+  font-size: 24px;
+  color: #1E90FF;
+  margin-bottom: 15px;
+}
+
+.recuadro p, .recuadro li {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.recuadro ul {
+  margin-left: 25px;
+}
+
+/* Estilo para el recuadro con relieve en la definición */
+.recuadro-relieve {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+}
+
+/* Estilo para el video más grande */
+.video-iot-grande {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Noticia debajo del video */
+.noticia-debajo-video {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  margin-top: 20px;
+}
+
+.noticia-debajo-video h4 {
+  color: #007bff;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.noticia-debajo-video p {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.noticia-debajo-video a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.noticia-debajo-video a:hover {
+  text-decoration: underline;
+}
+
+/* Centrar texto en recuadros */
+.texto-centrado {
+  text-align: center;
+}
+
+/* Recuadro principal con relieve */
+.recuadro-relieve {
+  background-color: #f0f8ff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  margin-bottom: 25px;
+}
+
+/* Recuadro secundario */
+.recuadro-secundario {
+  background-color: #e6f2ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  margin-bottom: 25px;
+}
+
+/* Video final centrado y tamaño decente */
+.video-iot {
+  display: block;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 720px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+
+/* Centrar texto en recuadros */
+.texto-centrado {
+  text-align: center;
+}
+
+/* Recuadro principal con relieve */
+.recuadro-relieve {
+  background-color: #f0f8ff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  margin-bottom: 25px;
+}
+
+/* Recuadro secundario */
+.recuadro-secundario {
+  background-color: #e6f2ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  margin-bottom: 25px;
+}
+
+/* Estilo para la nueva sección Desafíos */
+.desafios-nuevo {
+  background-color: #cce7ff; /* azul cielo, armoniza con sitio */
+  padding: 40px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contenedor-desafios {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.desafio-bloque {
+  background-color: #ffffff;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.desafio-bloque:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.desafio-bloque h3 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+.desafio-bloque ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  line-height: 1.5;
+}
+
+.practica-cisco {
+  background-color: #e6f0ff;
+}
+
+
+/* --- Preguntas Frecuentes Moderno --- */
+.preguntas-frecuentes {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.accordion-container {
+  margin-top: 20px;
+}
+
+.accordion {
+  background-color: #a2d2f7; /* Azul suave */
+  color: #03396c;
+  cursor: pointer;
+  padding: 18px 20px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-weight: 500;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+}
+
+.accordion:hover {
+  background-color: #92c6e0;
+}
+
+.accordion.active {
+  background-color: #7bb8d9;
+}
+
+.accordion .icon {
+  font-size: 1.3rem;
+  transition: transform 0.3s ease;
+}
+
+.panel {
+  padding: 0 20px;
+  background-color: #e6f4fb; /* Azul muy suave */
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 10px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.panel p {
+  padding: 12px 0;
+  margin: 0;
+  color: #03396c;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* --- Sección Contacto --- */
+.contacto {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.contacto .recuadro {
+  background-color: #e6f4fb; /* azul muy suave */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 2rem;
+  color: #03396c;
+  margin-bottom: 10px;
+}
+
+.contacto p {
+  font-size: 1rem;
+  color: #03396c;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.formulario-contacto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.formulario-contacto .form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.formulario-contacto label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #03396c;
+}
+
+.formulario-contacto input,
+.formulario-contacto select,
+.formulario-contacto textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #b0d4f1;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto select:focus,
+.formulario-contacto textarea:focus {
+  border-color: #7bb8d9;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.formulario-contacto textarea {
+  grid-column: 1 / -1;
+}
+
+.btn-enviar {
+  grid-column: 1 / -1;
+  padding: 15px;
+  background-color: #7bb8d9;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #5a9dcf;
+}
+
+@media (max-width: 768px) {
+  .formulario-contacto {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mensaje flotante */
+.mensaje-flotante {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #4BB543;
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.5s ease;
+  z-index: 999;
+}
+
+.mensaje-flotante.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
